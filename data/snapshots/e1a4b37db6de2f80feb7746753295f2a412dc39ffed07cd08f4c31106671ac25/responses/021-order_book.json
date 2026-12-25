@@ -1,0 +1,120 @@
+{
+  "bids": [
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 281523
+      },
+      "price": "17.7605382",
+      "amount": "191.5980347"
+    },
+    {
+      "price_r": {
+        "n": 444,
+        "d": 25
+      },
+      "price": "17.7600000",
+      "amount": "1249.9999986"
+    },
+    {
+      "price_r": {
+        "n": 266,
+        "d": 15
+      },
+      "price": "17.7333333",
+      "amount": "2499.9999999"
+    },
+    {
+      "price_r": {
+        "n": 438,
+        "d": 25
+      },
+      "price": "17.5200000",
+      "amount": "9999.9999999"
+    },
+    {
+      "price_r": {
+        "n": 1,
+        "d": 2147483647
+      },
+      "price": "0.0000000",
+      "amount": "0.0000005"
+    }
+  ],
+  "asks": [
+    {
+      "price_r": {
+        "n": 2500000,
+        "d": 140319
+      },
+      "price": "17.8165466",
+      "amount": "8.3533010"
+    },
+    {
+      "price_r": {
+        "n": 64088,
+        "d": 3597
+      },
+      "price": "17.8170698",
+      "amount": "74.1559174"
+    },
+    {
+      "price_r": {
+        "n": 52193,
+        "d": 2925
+      },
+      "price": "17.8437607",
+      "amount": "150.0000000"
+    },
+    {
+      "price_r": {
+        "n": 31835,
+        "d": 1763
+      },
+      "price": "18.0572887",
+      "amount": "600.0000000"
+    },
+    {
+      "price_r": {
+        "n": 10000,
+        "d": 63
+      },
+      "price": "158.7301587",
+      "amount": "22.1114698"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 2799
+      },
+      "price": "1786.3522687",
+      "amount": "16.0000000"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 317
+      },
+      "price": "15772.8706625",
+      "amount": "8.0000000"
+    },
+    {
+      "price_r": {
+        "n": 2147483647,
+        "d": 1
+      },
+      "price": "2147483647.0000000",
+      "amount": "0.0000003"
+    }
+  ],
+  "base": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "USDC",
+    "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+  },
+  "counter": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "ZARZ",
+    "asset_issuer": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U"
+  }
+}
